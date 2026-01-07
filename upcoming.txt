@@ -1,0 +1,38 @@
+1. AI Fitness Trainer
+
+What it is:
+
+Detect squats, pushups, posture
+
+Count reps
+
+Give feedback
+
+Why it’s strong:
+
+Real-world use
+
+AI + health domain
+
+Very impressive for interviews
+
+Tech: MediaPipe Pose + rule-based AI
+
+
+2. Smart Camera Assistant
+
+What it is:
+
+Gesture to start/stop recording
+
+Gesture zoom
+
+Gesture screenshot
+
+Why it’s practical:
+
+Content creators
+
+Touchless control
+
+3. learn sign-language using AI Camera as a tutor.
